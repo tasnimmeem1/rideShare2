@@ -1,7 +1,7 @@
 /**
  MyPriorityQueue (Heap-based Priority Queue)
  ------------------------------------------
- his class implements a priority queue using a binary heap stored in an ArrayList.
+ This class implements a priority queue using a binary heap stored in an ArrayList.
 
  The comparator decides which element has higher priority.
  - If comparator.compare(a, b) < 0, then a has higher priority than b.
@@ -11,7 +11,7 @@
  - poll (remove best): O(log n)
  - peek (view best): O(1)
  */
-package rideShare2;
+package rideShare3;
 import java.util.ArrayList;
 import java.util.Comparator;
 import java.util.List;
